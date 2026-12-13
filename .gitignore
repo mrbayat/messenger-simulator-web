@@ -1,0 +1,7 @@
+node_modules/
+profiles/
+states/
+results/
+app.config.json
+hooks/approve-qr.js
+.env

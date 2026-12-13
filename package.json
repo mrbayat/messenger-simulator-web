@@ -1,0 +1,17 @@
+{
+  "name": "messenger-simulator-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Real-browser load simulator for the E2EE messenger web client",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "provision": "node src/provision.js",
+    "start": "node src/run.js",
+    "analyze": "node src/analyze.js",
+    "smoke": "node test/smoke.js"
+  },
+  "dependencies": {
+    "playwright": "^1.63.0"
+  }
+}

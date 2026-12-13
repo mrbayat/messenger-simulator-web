@@ -1,0 +1,17 @@
+{
+  "baseUrl": "https://web.example.com",
+  "chatUrlTemplate": null,
+  "qr": {
+    "requestUrlPattern": "/api/auth/v1/qr/request",
+    "completeUrlPattern": "/api/auth/v1/qr/complete"
+  },
+  "selectors": {
+    "loggedIn": "[data-testid='chat-list']",
+    "searchInput": "[data-testid='search-input']",
+    "searchResult": "[data-testid='search-result']:has-text('{target}')",
+    "composer": "[data-testid='message-input']",
+    "sendButton": null,
+    "sentMessage": "[data-testid='message-out']:has-text('{text}')",
+    "ackedMessage": null
+  }
+}
